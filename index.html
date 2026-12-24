@@ -1,0 +1,2032 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phorn Sopheak | IT Support &amp; Technical</title>
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & Kantumruy Pro (Khmer) -->
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Kantumruy+Pro:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="font-sans text-charcoal antialiased selection:bg-slate-700 selection:text-white overflow-x-hidden"
+  >
+    <!-- ==================== 1. STICKY TOP NAVBAR ==================== -->
+    <header
+      id="navbar"
+      class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div class="flex items-center justify-between h-16 sm:h-20">
+          <!-- Left: Brand Logo -->
+          <a
+            href="#home"
+            class="brand-link flex items-center gap-2 text-charcoal font-display font-bold text-base sm:text-lg tracking-tight group"
+          >
+            <span class="brand-mark" aria-hidden="true">PS</span>
+            <span data-i18n="nav.brand">Portfolio</span>
+          </a>
+          <!-- Center: Desktop Navigation Links -->
+          <nav
+            class="hidden lg:flex items-center gap-6 xl:gap-7 text-xs xl:text-[13px] font-medium text-slate-700"
+          >
+            <a
+              href="#home"
+              data-i18n="nav.home"
+              class="nav-link hover:text-charcoal transition-colors relative py-1"
+              >Home</a
+            >
+            <a
+              href="#about"
+              data-i18n="nav.about"
+              class="nav-link hover:text-charcoal transition-colors relative py-1"
+              >About</a
+            >
+            <a
+              href="#skills"
+              data-i18n="nav.skills"
+              class="nav-link hover:text-charcoal transition-colors relative py-1"
+              >Skills</a
+            >
+            <a
+              href="#works"
+              data-i18n="nav.works"
+              class="nav-link hover:text-charcoal transition-colors relative py-1"
+              >Works</a
+            >
+            <a
+              href="#experience"
+              data-i18n="nav.experience"
+              class="nav-link hover:text-charcoal transition-colors relative py-1"
+              >Experience</a
+            >
+            <a
+              href="#contact"
+              data-i18n="nav.contact"
+              class="nav-link hover:text-charcoal transition-colors relative py-1"
+              >Contact</a
+            >
+          </nav>
+
+          <!-- Right: Bilingual Switcher + Social Icons + Mobile Menu Trigger -->
+          <div class="flex items-center gap-2.5 sm:gap-3.5 text-slate-700">
+            <!-- Pill-Shaped Segmented Language Toggle (EN | ខ្មែរ) -->
+            <div
+              role="group"
+              aria-label="Language Switcher"
+              class="inline-flex items-center p-0.5 rounded-full bg-white/45 backdrop-blur-md border border-white/75 shadow-sm"
+            >
+              <button
+                type="button"
+                data-lang-btn="en"
+                class="lang-toggle-btn px-2.5 py-1 rounded-full text-[11px] font-bold tracking-tight transition-all bg-slateBtn text-white shadow-sm"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                data-lang-btn="km"
+                class="lang-toggle-btn px-2.5 py-1 rounded-full text-[11px] font-semibold tracking-tight transition-all text-slate-700 hover:text-charcoal"
+              >
+                ខ្មែរ
+              </button>
+            </div>
+
+            <a
+              href="https://github.com/phornsopheak2025"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+              title="GitHub Profile"
+              class="social-icon-link"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="currentColor"
+                aria-hidden="true"
+                focusable="false"
+                class="github-icon"
+              >
+                <path
+                  d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 .1.76 2.2 3.32 1.56.1-.73.39-1.23.7-1.51-2.51-.29-5.15-1.26-5.15-5.6 0-1.24.44-2.25 1.16-3.04-.12-.29-.5-1.44.11-3 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.62 1.56.23 2.71.12 3 .72.79 1.15 1.8 1.15 3.04 0 4.35-2.64 5.3-5.16 5.59.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://t.me/phornsopheak005"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Telegram"
+              class="hidden sm:inline-flex hover:text-charcoal hover:-translate-y-0.5 transition-all p-1"
+            >
+              <svg
+                class="w-4 h-4 sm:w-[18px] sm:h-[18px]"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+                />
+              </svg>
+            </a>
+            <a
+              href="mailto:mrrsopheak640@gmail.com"
+              aria-label="Email Contact"
+              class="hidden sm:inline-flex hover:text-charcoal hover:-translate-y-0.5 transition-all p-1"
+            >
+              <svg
+                class="w-4 h-4 sm:w-[18px] sm:h-[18px]"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+            </a>
+
+            <!-- Mobile Hamburger Button -->
+            <button
+              id="mobile-menu-btn"
+              type="button"
+              aria-label="Toggle Menu"
+              class="lg:hidden p-2 rounded-lg text-charcoal hover:bg-white/40 transition-colors"
+            >
+              <svg
+                id="menu-open-icon"
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+              <svg
+                id="menu-close-icon"
+                class="w-5 h-5 hidden"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden bg-[#d5dbe5]/95 backdrop-blur-lg border-b border-white/50 px-6 py-4 space-y-2.5 shadow-lg"
+      >
+        <a
+          href="#home"
+          data-i18n="nav.home"
+          class="mobile-nav-link block py-2 text-sm font-medium text-charcoal hover:text-slate-600"
+          >Home</a
+        >
+        <a
+          href="#about"
+          data-i18n="nav.about"
+          class="mobile-nav-link block py-2 text-sm font-medium text-charcoal hover:text-slate-600"
+          >About</a
+        >
+        <a
+          href="#skills"
+          data-i18n="nav.skills"
+          class="mobile-nav-link block py-2 text-sm font-medium text-charcoal hover:text-slate-600"
+          >Skills</a
+        >
+        <a
+          href="#works"
+          data-i18n="nav.works"
+          class="mobile-nav-link block py-2 text-sm font-medium text-charcoal hover:text-slate-600"
+          >Works</a
+        >
+        <a
+          href="#experience"
+          data-i18n="nav.experience"
+          class="mobile-nav-link block py-2 text-sm font-medium text-charcoal hover:text-slate-600"
+          >Experience</a
+        >
+        <a
+          href="#contact"
+          data-i18n="nav.contact"
+          class="mobile-nav-link block py-2 text-sm font-medium text-charcoal hover:text-slate-600"
+          >Contact</a
+        >
+
+        <div class="mobile-social">
+          <a
+            href="https://github.com/phornsopheak2025"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://t.me/phornsopheak005"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram</a
+          >
+          <a href="mailto:mrrsopheak640@gmail.com">Email</a>
+        </div>
+
+        <!-- Mobile Language Switcher Bar -->
+        <div
+          class="pt-3 border-t border-white/60 flex items-center justify-between"
+        >
+          <span
+            data-i18n="nav.langLabel"
+            class="text-xs font-semibold text-slate-600"
+            >Language</span
+          >
+          <div
+            class="inline-flex items-center p-0.5 rounded-full bg-white/60 border border-white"
+          >
+            <button
+              type="button"
+              data-lang-btn="en"
+              class="lang-toggle-btn px-3 py-1 rounded-full text-xs font-bold transition-all bg-slateBtn text-white"
+            >
+              English
+            </button>
+            <button
+              type="button"
+              data-lang-btn="km"
+              class="lang-toggle-btn px-3 py-1 rounded-full text-xs font-semibold transition-all text-slate-700"
+            >
+              ខ្មែរ
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section
+      id="home"
+      class="hero-atmosphere relative pt-24 pb-16 sm:pt-28 sm:pb-20 lg:pt-32 lg:pb-24 overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-4"
+        >
+          <!-- Left Column: Intro Typography & Dual CTA Buttons -->
+          <div class="lg:col-span-5 text-left z-10 space-y-4 sm:space-y-5">
+            <h1
+              class="font-display font-extrabold text-3xl sm:text-4xl xl:text-[42px] leading-[1.18] tracking-tight text-charcoal"
+            >
+              <span data-i18n="hero.greeting">Hello I'm</span>
+              <span data-i18n="hero.name" class="text-[#515966]"
+                >Phorn Sopheak</span
+              >
+            </h1>
+            <p
+              data-i18n="hero.role"
+              class="font-display font-bold text-xl sm:text-2xl xl:text-[26px] text-white drop-shadow-[0_1px_2px_rgba(30,34,41,0.14)] tracking-tight"
+            >
+              Computer Science Student | IT Support &amp; Technical
+            </p>
+            <p
+              data-i18n="hero.bio"
+              class="text-slate-700 text-sm sm:text-[15px] leading-relaxed max-w-md font-normal"
+            >
+              Fourth-year Computer Science student with hands-on experience as a
+              Software Officer. Skilled in computer setup and troubleshooting,
+              operating system and software installation, PC assembly and
+              upgrades, and basic network support. Also developing programming
+              and web development skills through academic and personal projects.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="pt-2 flex flex-wrap items-center gap-3.5">
+              <a
+                id="download-cv-btn"
+                href="assets/CV/CURRICULUM VITEA.pdf"
+                download="Phorn-Sopheak-CV.pdf"
+                class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-slateBtn hover:bg-[#474d59] text-white text-xs sm:text-sm font-medium shadow-md hover:-translate-y-0.5 transition-all"
+              >
+                <svg
+                  class="w-4 h-4 flex-shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                  />
+                </svg>
+                <span data-i18n="hero.ctaDownloadCv">Download CV</span>
+              </a>
+              <a
+                href="#contact"
+                data-i18n="hero.ctaContact"
+                class="glass-btn inline-flex items-center justify-center px-6 py-2.5 rounded-lg text-white font-medium text-xs sm:text-sm shadow-sm"
+              >
+                Contact Me
+              </a>
+            </div>
+            <!-- Subtle Bilingual Download Status Notification -->
+            <p
+              id="cv-download-toast"
+              class="hidden text-xs font-semibold text-emerald-700 bg-white/70 backdrop-blur-sm border border-white px-3 py-1.5 rounded-lg inline-block shadow-sm"
+            ></p>
+          </div>
+
+          <!-- Center Column: Personal Profile Photo -->
+          <div
+            class="lg:col-span-4 flex justify-center items-center relative z-10 my-2 lg:my-0"
+          >
+            <div
+              class="hero-photo-wrap relative w-full max-w-[340px] sm:max-w-[380px] float-slow"
+            >
+              <div
+                class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-[86%] h-7 bg-slate-900/20 blur-xl rounded-full"
+              ></div>
+              <div
+                class="hero-photo-frame relative overflow-hidden rounded-[2rem] border border-white/80 shadow-[0_24px_55px_rgba(20,33,61,0.22)] aspect-[4/5] bg-slate-200"
+              >
+                <img
+                  src="assets/images/profile-main.webp"
+                  alt="រូបថតផ្ទាល់ខ្លួនរបស់ ផន សុភ័ក្រ"
+                  class="hero-profile-image w-full h-full object-cover"
+                  loading="eager"
+                  fetchpriority="high"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Frosted Glassmorphism Stats Card -->
+          <div class="lg:col-span-3 flex justify-center lg:justify-end z-10">
+            <div
+              class="glass-stats-card w-full max-w-[290px] rounded-xl p-6 space-y-4"
+            >
+              <div
+                class="flex items-center justify-between text-xs sm:text-[13px]"
+              >
+                <span
+                  data-i18n="stats.expLabel"
+                  class="text-slate-600 font-medium"
+                  >Experience</span
+                >
+                <span
+                  data-i18n="stats.expVal"
+                  class="text-white font-bold text-sm sm:text-base drop-shadow-[0_1px_1px_rgba(0,0,0,0.12)]"
+                  >3+ Years</span
+                >
+              </div>
+              <div
+                class="flex items-center justify-between text-xs sm:text-[13px]"
+              >
+                <span
+                  data-i18n="stats.projLabel"
+                  class="text-slate-600 font-medium"
+                  >Projects</span
+                >
+                <span
+                  data-i18n="stats.projVal"
+                  class="text-white font-bold text-sm sm:text-base drop-shadow-[0_1px_1px_rgba(0,0,0,0.12)]"
+                  >15+</span
+                >
+              </div>
+              <div
+                class="flex items-center justify-between text-xs sm:text-[13px]"
+              >
+                <span
+                  data-i18n="stats.techLabel"
+                  class="text-slate-600 font-medium"
+                  >Tech Stack</span
+                >
+                <span
+                  data-i18n="stats.techVal"
+                  class="text-white font-bold text-sm sm:text-base drop-shadow-[0_1px_1px_rgba(0,0,0,0.12)]"
+                  >10+</span
+                >
+              </div>
+              <div
+                class="pt-3 border-t border-white/40 flex items-center justify-between gap-2 text-[11px] sm:text-xs"
+              >
+                <span
+                  data-i18n="stats.availLabel"
+                  class="text-slate-600 font-medium whitespace-nowrap"
+                  >Availability :</span
+                >
+                <span
+                  class="text-emerald-600 font-bold tracking-tight flex items-center gap-1.5 text-right"
+                >
+                  <span
+                    class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0"
+                  ></span>
+                  <span data-i18n="stats.availVal">Available for Work</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. ABOUT ME SECTION ==================== -->
+    <section id="about" class="bg-white py-20 sm:py-24 lg:py-28">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div
+          class="reveal relative flex flex-col md:flex-row items-center justify-center"
+        >
+          <!-- Personal Full-Body Photo -->
+          <div
+            class="about-photo-wrap w-52 sm:w-60 md:w-64 flex-shrink-0 z-20 -mb-8 md:mb-0 md:-mr-10 select-none"
+          >
+            <div
+              class="about-photo-frame overflow-hidden rounded-[1.6rem] border-[5px] border-white shadow-[0_20px_42px_rgba(20,33,61,0.20)] bg-slate-200 aspect-[4/5]"
+            >
+              <img
+                src="assets/images/profile-full.webp"
+                alt="រូបថតពេញខ្លួនរបស់ ផន សុភ័ក្រ នៅតំបន់ប្រាសាទអង្គរ"
+                class="about-profile-image w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <!-- Rounded Light-Gray Card with Crisp Thin Dark Border matching Reference -->
+          <div
+            class="w-full max-w-2xl bg-aboutCard border border-[#9ca3af] rounded-xl shadow-about-card px-7 pt-12 pb-8 sm:px-10 md:pl-16 md:pr-10 md:py-9 z-10"
+          >
+            <h2
+              data-i18n="about.title"
+              class="font-display font-bold text-2xl sm:text-[26px] text-charcoal tracking-tight"
+            >
+              About Me
+            </h2>
+            <p
+              data-i18n="about.summary"
+              class="mt-3.5 text-slate-600 text-xs sm:text-sm leading-relaxed"
+            >
+              I'm
+              <strong class="text-charcoal font-semibold">Phorn Sopheak</strong
+              >, a Software Engineer &amp; Software Officer at
+              <strong class="text-charcoal font-semibold"
+                >Top Tech Computer</strong
+              >
+              in Phnom Penh and a fourth-year Computer Science student at the
+              <strong class="text-charcoal font-semibold"
+                >Royal University of Phnom Penh (RUPP)</strong
+              >. I specialize in building practical full-stack web applications,
+              desktop automation utilities, and IoT systems with clean
+              architecture and reliable performance.
+            </p>
+
+            <!-- Expandable More Bio Panel -->
+            <div
+              id="about-more-panel"
+              class="hidden mt-4 pt-4 border-t border-slate-300/80 text-xs sm:text-sm text-slate-600 space-y-2.5"
+            >
+              <p data-i18n="about.details">
+                From designing enterprise school management systems in
+                <span class="font-medium text-charcoal"
+                  >ASP.NET Core MVC &amp; SQL Server</span
+                >
+                to automating hardware barcode workflows with
+                <span class="font-medium text-charcoal">Python</span> and
+                building wireless
+                <span class="font-medium text-charcoal">ESP32</span> hardware
+                controllers, I enjoy solving real operational problems
+                end-to-end.
+              </p>
+              <div class="flex flex-wrap gap-2 pt-1">
+                <span
+                  data-i18n="about.badgeLoc"
+                  class="px-2.5 py-1 rounded-md bg-white border border-slate-300 text-[11px] font-medium text-slate-700"
+                  >Phnom Penh, Cambodia</span
+                >
+                <span
+                  data-i18n="about.badgeEdu"
+                  class="px-2.5 py-1 rounded-md bg-white border border-slate-300 text-[11px] font-medium text-slate-700"
+                  >B.Sc. Computer Science (RUPP)</span
+                >
+                <span
+                  data-i18n="about.badgeRole"
+                  class="px-2.5 py-1 rounded-md bg-white border border-slate-300 text-[11px] font-medium text-slate-700"
+                  >Full-Stack &amp; Desktop Dev</span
+                >
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap items-center gap-3.5">
+              <button
+                id="learn-more-btn"
+                type="button"
+                class="px-5 py-2 rounded-lg bg-white border border-slate-500 hover:border-charcoal hover:bg-slate-50 text-charcoal text-xs font-semibold shadow-sm transition-all"
+              >
+                Learn More
+              </button>
+              <a
+                href="#experience"
+                data-i18n="about.timelineLink"
+                class="text-xs font-medium text-slate-600 hover:text-charcoal underline underline-offset-4 transition-colors"
+              >
+                View Career Timeline &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. MY TECH STACK SECTION (OBSIDIAN DARK) ==================== -->
+    <section id="skills" class="bg-obsidian text-white py-20 sm:py-24 lg:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- Section Header matching Reference -->
+        <div class="text-center max-w-xl mx-auto reveal">
+          <h2
+            data-i18n="skills.title"
+            class="font-display font-bold text-2xl sm:text-3xl tracking-tight text-white"
+          >
+            My Tech Stack
+          </h2>
+          <p
+            data-i18n="skills.subtitle"
+            class="mt-2 text-xs sm:text-sm text-slate-400"
+          >
+            Technologies I specialize in
+          </p>
+
+          <!-- Category Filter Tabs -->
+          <div
+            class="mt-7 inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-xl bg-obsidianCard border border-obsidianBorder"
+          >
+            <button
+              type="button"
+              data-skill-filter="all"
+              data-i18n="skills.tabAll"
+              class="skill-filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-700 text-white transition-all"
+            >
+              All
+            </button>
+            <button
+              type="button"
+              data-skill-filter="web"
+              data-i18n="skills.tabWeb"
+              class="skill-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition-all"
+            >
+              Web &amp; Backend
+            </button>
+            <button
+              type="button"
+              data-skill-filter="desktop"
+              data-i18n="skills.tabDesktop"
+              class="skill-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition-all"
+            >
+              Desktop &amp; Mobile
+            </button>
+            <button
+              type="button"
+              data-skill-filter="iot"
+              data-i18n="skills.tabSystems"
+              class="skill-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition-all"
+            >
+              Database &amp; Systems
+            </button>
+          </div>
+        </div>
+
+        <!-- Tech Cards Grid matching Reference Card Silhouette -->
+        <div
+          id="skills-grid"
+          class="reveal mt-10 sm:mt-12 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 sm:gap-5"
+        >
+          <!-- Card 1: C# / .NET -->
+          <div
+            data-category="web desktop"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <span
+                class="font-display font-extrabold text-2xl tracking-tighter"
+                >C#</span
+              >
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              C# / .NET
+            </h3>
+            <span
+              data-i18n="skills.card1Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Enterprise &amp; OOP</span
+            >
+          </div>
+
+          <!-- Card 2: ASP.NET Core -->
+          <div
+            data-category="web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              ASP.NET Core
+            </h3>
+            <span
+              data-i18n="skills.card2Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >MVC &amp; REST APIs</span
+            >
+          </div>
+
+          <!-- Card 3: Python -->
+          <div
+            data-category="desktop web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M11.914 2C7.42 2 7.7 3.947 7.7 3.947l.005 2.018h4.29v.606H5.998S3 6.23 3 10.752c0 4.521 2.618 4.362 2.618 4.362h1.563v-2.099s-.084-2.618 2.576-2.618h4.434s2.492.04 2.492-2.408V4.468S17.062 2 11.914 2zm-2.46 1.425a.797.797 0 1 1 0 1.594.797.797 0 0 1 0-1.594zM12.086 22c4.494 0 4.214-1.947 4.214-1.947l-.005-2.018h-4.29v-.606h5.997S21 17.77 21 13.248c0-4.521-2.618-4.362-2.618-4.362h-1.563v2.099s.084 2.618-2.576 2.618H9.809s-2.492-.04-2.492 2.408v3.521S6.938 22 12.086 22zm2.46-1.425a.797.797 0 1 1 0-1.594.797.797 0 0 1 0 1.594z"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              Python
+            </h3>
+            <span
+              data-i18n="skills.card3Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Automation &amp; GUI</span
+            >
+          </div>
+
+          <!-- Card 4: Flutter / Dart -->
+          <div
+            data-category="desktop"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              Flutter / Dart
+            </h3>
+            <span
+              data-i18n="skills.card4Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Cross-Platform Apps</span
+            >
+          </div>
+
+          <!-- Card 5: JavaScript -->
+          <div
+            data-category="web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <div
+                class="px-2 py-1 rounded bg-slate-300 text-obsidian font-display font-extrabold text-sm tracking-tight"
+              >
+                .JS
+              </div>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              JavaScript
+            </h3>
+            <span
+              data-i18n="skills.card5Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >ES6+ &amp; DOM</span
+            >
+          </div>
+
+          <!-- Card 6: Node.js -->
+          <div
+            data-category="web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 2l8.66 5v10L12 22l-8.66-5V7L12 2z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 12v10m0-10l8.66-5M12 12L3.34 7"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              Node.js
+            </h3>
+            <span
+              data-i18n="skills.card6Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Express &amp; APIs</span
+            >
+          </div>
+
+          <!-- Card 7: Tailwind CSS & HTML5 -->
+          <div
+            data-category="web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              Tailwind &amp; HTML5
+            </h3>
+            <span
+              data-i18n="skills.card7Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Responsive UI</span
+            >
+          </div>
+
+          <!-- Card 8: SQL Server & MySQL -->
+          <div
+            data-category="iot web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              SQL Server &amp; MySQL
+            </h3>
+            <span
+              data-i18n="skills.card8Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Relational Schema</span
+            >
+          </div>
+
+          <!-- Card 9: ESP32 / Embedded C -->
+          <div
+            data-category="iot"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <rect x="6" y="6" width="12" height="12" rx="2" />
+                <path
+                  d="M9 1v5M15 1v5M9 18v5M15 18v5M1 9h5M1 15h5M18 9h5M18 15h5"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              ESP32 / IoT
+            </h3>
+            <span
+              data-i18n="skills.card9Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Embedded C &amp; Wi-Fi</span
+            >
+          </div>
+
+          <!-- Card 10: Linux (CentOS) -->
+          <div
+            data-category="iot web"
+            class="skill-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-xl p-6 flex flex-col items-center justify-center text-center transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_12px_28px_rgba(0,0,0,0.45)]"
+          >
+            <div
+              class="w-14 h-14 mb-4 flex items-center justify-center rounded-xl bg-slate-800/70 text-slate-300 group-hover:text-white group-hover:scale-110 transition-all"
+            >
+              <svg
+                class="w-8 h-8"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                />
+              </svg>
+            </div>
+            <h3
+              class="font-display font-semibold text-xs sm:text-sm text-slate-100"
+            >
+              Linux (CentOS)
+            </h3>
+            <span
+              data-i18n="skills.card10Sub"
+              class="mt-1 text-[11px] text-slate-500"
+              >Server &amp; CLI</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. FEATURED WORKS / PROJECTS SECTION ==================== -->
+    <section
+      id="works"
+      class="bg-[#11151e] text-white py-20 sm:py-24 lg:py-28 border-t border-obsidianBorder"
+    >
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal"
+        >
+          <div>
+            <span
+              data-i18n="works.eyebrow"
+              class="text-xs font-semibold uppercase tracking-widest text-slate-400"
+              >Portfolio</span
+            >
+            <h2
+              data-i18n="works.title"
+              class="mt-1 font-display font-bold text-2xl sm:text-3xl tracking-tight text-white"
+            >
+              Featured Works
+            </h2>
+            <p
+              data-i18n="works.subtitle"
+              class="mt-2 text-xs sm:text-sm text-slate-400 max-w-lg"
+            >
+              Real-world enterprise systems, desktop automation tools, and IoT
+              solutions engineered for reliability and speed.
+            </p>
+          </div>
+
+          <!-- Project Category Filters -->
+          <div
+            class="inline-flex flex-wrap gap-2 p-1.5 rounded-xl bg-obsidianCard border border-obsidianBorder self-start md:self-auto"
+          >
+            <button
+              type="button"
+              data-project-filter="all"
+              data-i18n="works.tabAll"
+              class="project-filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-medium bg-slate-700 text-white transition-all"
+            >
+              All (7)
+            </button>
+            <button
+              type="button"
+              data-project-filter="web"
+              data-i18n="works.tabWeb"
+              class="project-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-medium text-slate-400 hover:text-white transition-all"
+            >
+              Web
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div
+          id="projects-grid"
+          class="reveal mt-10 sm:mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- Project 4: RUPP E4Shop -->
+          <article
+            data-project-category="web"
+            class="project-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5"
+          >
+            <div>
+              <div
+                class="h-44 bg-gradient-to-br from-[#eaf1ff] via-[#dce8ff] to-[#f7f9ff] p-5 relative overflow-hidden flex flex-col justify-between border-b border-obsidianBorder"
+              >
+                <div class="flex items-center justify-between">
+                  <span
+                    data-i18n="proj.e4shop.badge"
+                    class="px-2.5 py-1 rounded-md bg-blue-600/10 border border-blue-500/20 text-blue-700 text-[10px] font-semibold uppercase tracking-wider"
+                    >React E-commerce</span
+                  >
+                  <span class="text-xs font-mono text-slate-600"
+                    >React · Vite</span
+                  >
+                </div>
+                <div
+                  class="rounded-xl bg-white/90 border border-blue-100 shadow-lg p-3"
+                >
+                  <div
+                    class="flex items-center justify-between text-[10px] font-semibold text-slate-700"
+                  >
+                    <span>E4SHOP</span
+                    ><span class="text-blue-600"
+                      >Phones · Computers · Watches</span
+                    >
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 mt-3">
+                    <div
+                      class="rounded-lg bg-slate-100 h-14 flex items-center justify-center text-2xl"
+                    >
+                      📱
+                    </div>
+                    <div
+                      class="rounded-lg bg-slate-100 h-14 flex items-center justify-center text-2xl"
+                    >
+                      💻
+                    </div>
+                    <div
+                      class="rounded-lg bg-slate-100 h-14 flex items-center justify-center text-2xl"
+                    >
+                      ⌚
+                    </div>
+                  </div>
+                  <div
+                    class="mt-2 h-1.5 rounded-full bg-blue-100 overflow-hidden"
+                  >
+                    <div class="w-2/3 h-full bg-blue-500 rounded-full"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3
+                  data-i18n="proj.e4shop.title"
+                  class="font-display font-bold text-lg text-white group-hover:text-sky-300 transition-colors"
+                >
+                  RUPP E4Shop — Online Shopping Website
+                </h3>
+                <p
+                  data-i18n="proj.e4shop.desc"
+                  class="mt-2 text-xs sm:text-[13px] text-slate-400 leading-relaxed"
+                >
+                  A responsive online storefront for browsing phones, computers,
+                  and watches. Includes product categories, filtering, product
+                  details, quick view, shopping cart interactions, and
+                  light/dark theme support.
+                </p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >React</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >Vite</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >Tailwind CSS</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >Bootstrap</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-obsidianBorder/60"
+            >
+              <a
+                href="projects/Rupp-E4Shop-main/e4shop-demo/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-white hover:text-blue-300 flex items-center gap-1.5 transition-colors"
+                ><span data-i18n="works.viewDemo">View Demo</span
+                ><span>&rarr;</span></a
+              >
+              <span class="text-[11px] text-slate-500">Demo included</span>
+            </div>
+          </article>
+
+          <!-- Project 5: Coffee Shop Website -->
+          <article
+            data-project-category="web"
+            class="project-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5"
+          >
+            <div>
+              <div
+                class="h-44 bg-gradient-to-br from-[#3b141c] via-[#5a2630] to-[#241015] p-5 relative overflow-hidden flex flex-col justify-between border-b border-obsidianBorder"
+              >
+                <div class="flex items-center justify-between">
+                  <span
+                    data-i18n="proj.coffee.badge"
+                    class="px-2.5 py-1 rounded-md bg-amber-300/15 border border-amber-200/30 text-amber-200 text-[10px] font-semibold uppercase tracking-wider"
+                    >Responsive Business Website</span
+                  >
+                  <span class="text-xs font-mono text-amber-100/70"
+                    >HTML · CSS · JS</span
+                  >
+                </div>
+                <div class="flex items-center justify-between">
+                  <div class="text-amber-50">
+                    <div
+                      class="text-[10px] uppercase tracking-[0.3em] text-amber-200"
+                    >
+                      Coffee House
+                    </div>
+                    <div class="text-2xl font-serif font-bold mt-1">
+                      Make your day<br />great with coffee.
+                    </div>
+                    <div
+                      class="mt-2 rounded-full bg-amber-100 text-[#3b141c] px-3 py-1 text-[9px] inline-block font-semibold"
+                    >
+                      Explore Menu
+                    </div>
+                  </div>
+                  <div class="text-6xl drop-shadow-xl">☕</div>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3
+                  data-i18n="proj.coffee.title"
+                  class="font-display font-bold text-lg text-white group-hover:text-amber-300 transition-colors"
+                >
+                  Coffee Shop Website
+                </h3>
+                <p
+                  data-i18n="proj.coffee.desc"
+                  class="mt-2 text-xs sm:text-[13px] text-slate-400 leading-relaxed"
+                >
+                  A coffee shop website featuring a responsive navigation menu,
+                  shop introduction, menu section, customer testimonials, image
+                  gallery, and a contact form that opens the visitor's email
+                  application.
+                </p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >HTML</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >CSS</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >JavaScript</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >Font Awesome</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-obsidianBorder/60"
+            >
+              <a
+                href="projects/ProjectCoffce/Coffe.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-white hover:text-amber-300 flex items-center gap-1.5 transition-colors"
+                ><span data-i18n="works.viewDemo">View Demo</span
+                ><span>&rarr;</span></a
+              >
+              <span class="text-[11px] text-slate-500">Demo included</span>
+            </div>
+          </article>
+
+          <!-- Project 7: Flower Shop -->
+          <article
+            data-project-category="web"
+            class="project-card group bg-obsidianCard border border-obsidianBorder hover:border-slate-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5"
+          >
+            <div>
+              <div
+                class="h-44 bg-gradient-to-br from-[#fff0f4] via-[#ffe1e9] to-[#fff8fa] p-5 relative overflow-hidden flex flex-col justify-between border-b border-obsidianBorder"
+              >
+                <div class="flex items-center justify-between">
+                  <span
+                    data-i18n="proj.flower.badge"
+                    class="px-2.5 py-1 rounded-md bg-pink-600/10 border border-pink-500/20 text-pink-700 text-[10px] font-semibold uppercase tracking-wider"
+                    >Interactive Storefront</span
+                  >
+                  <span class="text-xs font-mono text-slate-600"
+                    >HTML · CSS · JS</span
+                  >
+                </div>
+                <div class="flex items-center justify-between">
+                  <div class="text-[#5b2337]">
+                    <div
+                      class="text-[10px] uppercase tracking-[0.3em] text-pink-700"
+                    >
+                      Flower Boutique
+                    </div>
+                    <div class="text-2xl font-serif font-bold mt-1">
+                      Fresh flowers<br />for every moment.
+                    </div>
+                    <div
+                      class="mt-2 rounded-full bg-[#b84e70] text-white px-3 py-1 text-[9px] inline-block font-semibold"
+                    >
+                      Explore Flowers
+                    </div>
+                  </div>
+                  <div class="text-6xl drop-shadow-xl">💐</div>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3
+                  data-i18n="proj.flower.title"
+                  class="font-display font-bold text-lg text-white group-hover:text-pink-300 transition-colors"
+                >
+                  Flower — Online Flower Shop
+                </h3>
+                <p
+                  data-i18n="proj.flower.desc"
+                  class="mt-2 text-xs sm:text-[13px] text-slate-400 leading-relaxed"
+                >
+                  A flower shop storefront with product browsing, shopping cart
+                  and wishlist panels, interactive dialogs, responsive layouts,
+                  and contact and newsletter forms.
+                </p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >HTML</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >CSS</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >JavaScript</span
+                  >
+                  <span
+                    class="px-2.5 py-0.5 rounded bg-slate-800 text-slate-300 text-[11px]"
+                    >Font Awesome</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="px-6 pb-6 pt-2 flex items-center justify-between border-t border-obsidianBorder/60"
+            >
+              <a
+                href="projects/Flower_Project/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-white hover:text-pink-300 flex items-center gap-1.5 transition-colors"
+                ><span data-i18n="works.viewDemo">View Demo</span
+                ><span>&rarr;</span></a
+              >
+              <span class="text-[11px] text-slate-500">Demo included</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. SERVICES & EXPERIENCE SECTION ==================== -->
+    <section id="services" class="bg-white py-20 sm:py-24 lg:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- Experience & Education Timeline -->
+        <div id="experience" class="reveal">
+          <div class="text-center max-w-xl mx-auto mb-12">
+            <span
+              data-i18n="exp.eyebrow"
+              class="text-xs font-semibold uppercase tracking-widest text-slate-500"
+              >Background</span
+            >
+            <h2
+              data-i18n="exp.title"
+              class="mt-1 font-display font-bold text-2xl sm:text-3xl tracking-tight text-charcoal"
+            >
+              Experience &amp; Education
+            </h2>
+          </div>
+
+          <div class="max-w-3xl mx-auto space-y-6">
+            <h3
+              data-i18n="exp.work"
+              class="pt-4 font-display font-bold text-lg text-charcoal"
+            >
+              Work Experience
+            </h3>
+            <div
+              class="relative pl-8 sm:pl-10 border-l-2 border-slate-300 pb-2"
+            >
+              <span
+                class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-charcoal border-4 border-white shadow"
+              ></span>
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3
+                    data-i18n="exp.job1.role"
+                    class="font-display font-bold text-base sm:text-lg text-charcoal"
+                  >
+                    Software Officer
+                  </h3>
+                  <span
+                    data-i18n="exp.job1.period"
+                    class="px-3 py-1 rounded-full bg-charcoal text-white text-[11px] font-semibold"
+                    >June 2025 &ndash; Present</span
+                  >
+                </div>
+                <p
+                  data-i18n="exp.job1.company"
+                  class="mt-1 text-xs sm:text-sm font-semibold text-slate-700"
+                >
+                  Top Tech Computer &bull; Phnom Penh, Cambodia
+                </p>
+                <ul
+                  class="mt-3 space-y-1.5 text-xs sm:text-sm text-slate-600 list-disc list-inside"
+                >
+                  <li data-i18n="exp.job1.b1">
+                    Installed and configured operating systems, software, and
+                    drivers.
+                  </li>
+                  <li data-i18n="exp.job1.b2">
+                    Troubleshot laptop and desktop software issues, configured
+                    network connections, and assembled and upgraded desktop PCs.
+                  </li>
+                  <li data-i18n="exp.job1.b3">
+                    Provided technical support and computer maintenance to
+                    customers.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div
+              class="relative pl-8 sm:pl-10 border-l-2 border-slate-300 pb-2"
+            >
+              <span
+                class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-white shadow"
+              ></span>
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3
+                    data-i18n="exp.job2.role"
+                    class="font-display font-bold text-base sm:text-lg text-charcoal"
+                  >
+                    Barista
+                  </h3>
+                  <span
+                    data-i18n="exp.job2.period"
+                    class="px-3 py-1 rounded-full bg-white border border-slate-400 text-charcoal text-[11px] font-semibold"
+                    >2024 &ndash; 2025</span
+                  >
+                </div>
+                <p
+                  data-i18n="exp.job2.company"
+                  class="mt-1 text-xs sm:text-sm font-semibold text-slate-700"
+                >
+                  Garden Coffee
+                </p>
+                <ul
+                  class="mt-3 space-y-1.5 text-xs sm:text-sm text-slate-600 list-disc list-inside"
+                >
+                  <li data-i18n="exp.job2.b1">
+                    Prepared and served coffee, beverages, and food with
+                    attention to quality and customer service.
+                  </li>
+                  <li data-i18n="exp.job2.b2">
+                    Handled cash and card transactions accurately.
+                  </li>
+                  <li data-i18n="exp.job2.b3">
+                    Kept the workspace clean and organized, supported daily
+                    operations, and helped with stock and inventory.
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <h3
+              data-i18n="exp.edu"
+              class="pt-4 font-display font-bold text-lg text-charcoal"
+            >
+              Education
+            </h3>
+            <div
+              class="relative pl-8 sm:pl-10 border-l-2 border-slate-300 pb-2"
+            >
+              <span
+                class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-charcoal border-4 border-white shadow"
+              ></span>
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3
+                    data-i18n="exp.edu1.degree"
+                    class="font-display font-bold text-base sm:text-lg text-charcoal"
+                  >
+                    Bachelor of Science in Computer Science
+                  </h3>
+                  <span
+                    data-i18n="exp.edu1.period"
+                    class="px-3 py-1 rounded-full bg-charcoal text-white text-[11px] font-semibold"
+                    >2023 &ndash; Present</span
+                  >
+                </div>
+                <p
+                  data-i18n="exp.edu1.school"
+                  class="mt-1 text-xs sm:text-sm font-semibold text-slate-700"
+                >
+                  Royal University of Phnom Penh (RUPP)
+                </p>
+              </div>
+            </div>
+            <div
+              class="relative pl-8 sm:pl-10 border-l-2 border-slate-300 pb-2"
+            >
+              <span
+                class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-white shadow"
+              ></span>
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3
+                    data-i18n="exp.edu2.degree"
+                    class="font-display font-bold text-base sm:text-lg text-charcoal"
+                  >
+                    High School
+                  </h3>
+                  <span
+                    data-i18n="exp.edu2.period"
+                    class="px-3 py-1 rounded-full bg-white border border-slate-400 text-charcoal text-[11px] font-semibold"
+                    >2017 &ndash; 2023</span
+                  >
+                </div>
+                <p
+                  data-i18n="exp.edu2.school"
+                  class="mt-1 text-xs sm:text-sm font-semibold text-slate-700"
+                >
+                  Kampong Samrong High School
+                </p>
+              </div>
+            </div>
+            <div
+              class="relative pl-8 sm:pl-10 border-l-2 border-slate-300 pb-2"
+            >
+              <span
+                class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-500 border-4 border-white shadow"
+              ></span>
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h3
+                    data-i18n="exp.edu3.degree"
+                    class="font-display font-bold text-base sm:text-lg text-charcoal"
+                  >
+                    Primary School
+                  </h3>
+                  <span
+                    data-i18n="exp.edu3.period"
+                    class="px-3 py-1 rounded-full bg-white border border-slate-400 text-charcoal text-[11px] font-semibold"
+                    >2011 &ndash; 2017</span
+                  >
+                </div>
+                <p
+                  data-i18n="exp.edu3.school"
+                  class="mt-1 text-xs sm:text-sm font-semibold text-slate-700"
+                >
+                  Hun Sen Samrong Primary School
+                </p>
+              </div>
+            </div>
+            <div class="grid gap-5 pt-6 md:grid-cols-2">
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <h3
+                  data-i18n="exp.lang"
+                  class="font-display font-bold text-base text-charcoal"
+                >
+                  Languages
+                </h3>
+                <dl class="mt-3 space-y-2 text-xs sm:text-sm">
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.lang.km"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      Khmer
+                    </dt>
+                    <dd data-i18n="exp.lang.kmv" class="text-slate-600">
+                      Mother tongue
+                    </dd>
+                  </div>
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.lang.en"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      English
+                    </dt>
+                    <dd data-i18n="exp.lang.env" class="text-slate-600">
+                      Intermediate (Basic proficiency with good reading and
+                      listening comprehension).
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+              <div
+                class="bg-aboutCard border border-slate-300 rounded-xl p-6 shadow-sm"
+              >
+                <h3
+                  data-i18n="exp.sk"
+                  class="font-display font-bold text-base text-charcoal"
+                >
+                  Other Skills
+                </h3>
+                <dl class="mt-3 space-y-2 text-xs sm:text-sm">
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.sk.l1"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      Programming
+                    </dt>
+                    <dd data-i18n="exp.sk.v1" class="text-slate-600">
+                      C/C++, Java, C#/.NET
+                    </dd>
+                  </div>
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.sk.l2"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      Web Development
+                    </dt>
+                    <dd data-i18n="exp.sk.v2" class="text-slate-600">
+                      HTML, CSS, JavaScript, React.js, PHP/Laravel
+                    </dd>
+                  </div>
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.sk.l3"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      Mobile Development
+                    </dt>
+                    <dd data-i18n="exp.sk.v3" class="text-slate-600">
+                      Dart & Flutter (currently studying, Year 4)
+                    </dd>
+                  </div>
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.sk.l4"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      Databases
+                    </dt>
+                    <dd data-i18n="exp.sk.v4" class="text-slate-600">
+                      Basic SQL and database management
+                    </dd>
+                  </div>
+                  <div class="flex flex-wrap gap-x-3">
+                    <dt
+                      data-i18n="exp.sk.l5"
+                      class="font-semibold text-charcoal sm:w-40 shrink-0"
+                    >
+                      Networking
+                    </dt>
+                    <dd data-i18n="exp.sk.v5" class="text-slate-600">
+                      Basic networking and troubleshooting
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CONTACT & FOOTER SECTION ==================== -->
+    <section
+      id="contact"
+      class="hero-atmosphere py-20 sm:py-24 border-t border-white/60"
+    >
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="reveal text-center max-w-xl mx-auto">
+          <span
+            data-i18n="contact.eyebrow"
+            class="text-xs font-semibold uppercase tracking-widest text-slate-600"
+            >Get In Touch</span
+          >
+          <h2
+            data-i18n="contact.title"
+            class="mt-1 font-display font-bold text-2xl sm:text-3xl tracking-tight text-charcoal"
+          >
+            Let's Work Together
+          </h2>
+          <p
+            data-i18n="contact.subtitle"
+            class="mt-2 text-xs sm:text-sm text-slate-700"
+          >
+            Have a web application, desktop automation tool, or software
+            engineering opportunity in mind? Send a message below.
+          </p>
+        </div>
+
+        <div
+          class="reveal mt-10 sm:mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
+        >
+          <!-- Left Contact Details Card -->
+          <div
+            class="lg:col-span-5 glass-stats-card rounded-2xl p-6 sm:p-7 space-y-5"
+          >
+            <div>
+              <h3
+                data-i18n="contact.infoTitle"
+                class="font-display font-bold text-lg text-charcoal"
+              >
+                Contact Information
+              </h3>
+              <p
+                data-i18n="contact.infoDesc"
+                class="mt-1 text-xs text-slate-600"
+              >
+                Available for freelance projects, full-time roles, and technical
+                collaboration.
+              </p>
+            </div>
+
+            <div class="space-y-4 text-xs sm:text-sm">
+              <div class="flex items-start gap-3.5">
+                <div
+                  class="w-9 h-9 rounded-lg bg-charcoal text-white flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <div
+                    data-i18n="contact.locLabel"
+                    class="font-semibold text-charcoal"
+                  >
+                    Location
+                  </div>
+                  <div data-i18n="contact.locVal" class="text-slate-600">
+                    Phnom Penh, Cambodia
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div
+                  class="w-9 h-9 rounded-lg bg-charcoal text-white flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <div
+                    data-i18n="contact.emailLabel"
+                    class="font-semibold text-charcoal"
+                  >
+                    Email
+                  </div>
+                  <div class="text-slate-600">sopheakphorn.pk@gmail.com</div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div
+                  class="w-9 h-9 rounded-lg bg-charcoal text-white flex items-center justify-center flex-shrink-0"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <div class="font-semibold text-charcoal">Telegram</div>
+                  <a
+                    href="https://t.me/phornsopheak"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-slate-700 hover:underline"
+                    >@phornsopheak</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="pt-4 border-t border-white/50 flex flex-wrap items-center gap-2.5"
+            >
+              <a
+                href="https://github.com/phornsopheak2025"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3.5 py-2 rounded-lg bg-white/60 hover:bg-white text-charcoal text-xs font-semibold transition-all"
+              >
+                GitHub
+              </a>
+              <a
+                href="https://t.me/phornsopheak"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3.5 py-2 rounded-lg bg-white/60 hover:bg-white text-charcoal text-xs font-semibold transition-all"
+              >
+                Telegram
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                data-i18n="contact.copyBtn"
+                class="px-3.5 py-2 rounded-lg bg-slateBtn hover:bg-slateBtnHover text-white text-xs font-semibold transition-all"
+              >
+                Copy Email
+              </button>
+            </div>
+            <p
+              id="copy-feedback"
+              data-i18n="contact.copiedToast"
+              class="hidden text-xs font-semibold text-emerald-700"
+            >
+              Copied!
+            </p>
+          </div>
+
+          <!-- Right Interactive Contact Form -->
+          <div
+            class="lg:col-span-7 bg-white/85 backdrop-blur-md border border-white rounded-2xl p-6 sm:p-8 shadow-about-card"
+          >
+            <form id="contact-form" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    for="sender-name"
+                    data-i18n="form.nameLabel"
+                    class="block text-xs font-semibold text-charcoal mb-1.5"
+                    >Your Name</label
+                  >
+                  <input
+                    type="text"
+                    id="sender-name"
+                    name="name"
+                    required
+                    data-i18n-placeholder="form.namePlaceholder"
+                    placeholder="John Doe"
+                    class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-charcoal focus:outline-none text-xs sm:text-sm text-charcoal"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="sender-email"
+                    data-i18n="form.emailLabel"
+                    class="block text-xs font-semibold text-charcoal mb-1.5"
+                    >Email Address</label
+                  >
+                  <input
+                    type="email"
+                    id="sender-email"
+                    name="email"
+                    required
+                    data-i18n-placeholder="form.emailPlaceholder"
+                    placeholder="john@example.com"
+                    class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-charcoal focus:outline-none text-xs sm:text-sm text-charcoal"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label
+                  for="sender-subject"
+                  data-i18n="form.subjectLabel"
+                  class="block text-xs font-semibold text-charcoal mb-1.5"
+                  >Subject</label
+                >
+                <input
+                  type="text"
+                  id="sender-subject"
+                  name="subject"
+                  required
+                  data-i18n-placeholder="form.subjectPlaceholder"
+                  placeholder="Web App / Desktop Automation / Collaboration"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-charcoal focus:outline-none text-xs sm:text-sm text-charcoal"
+                />
+              </div>
+
+              <div>
+                <label
+                  for="sender-message"
+                  data-i18n="form.messageLabel"
+                  class="block text-xs font-semibold text-charcoal mb-1.5"
+                  >Message</label
+                >
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  required
+                  data-i18n-placeholder="form.messagePlaceholder"
+                  placeholder="Tell me about your project requirements or timeline..."
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 focus:border-charcoal focus:outline-none text-xs sm:text-sm text-charcoal resize-none"
+                ></textarea>
+              </div>
+
+              <div
+                class="pt-1 flex flex-wrap items-center justify-between gap-4"
+              >
+                <button
+                  type="submit"
+                  data-i18n="form.submitBtn"
+                  class="px-6 py-2.5 rounded-lg bg-slateBtn hover:bg-slateBtnHover text-white text-xs sm:text-sm font-semibold shadow-md transition-all"
+                >
+                  Send Message
+                </button>
+                <span
+                  id="form-status"
+                  class="text-xs font-medium hidden"
+                ></span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-obsidian text-slate-400 py-8 border-t border-obsidianBorder"
+    >
+      <div
+        class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs"
+      >
+        <div class="flex items-center gap-2 text-white font-display font-bold">
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+            />
+          </svg>
+          <span data-i18n="footer.brand">Phorn Sopheak</span>
+        </div>
+        <p>
+          &copy; <span id="current-year"></span>
+          <span data-i18n="footer.copyright"
+            >Phorn Sopheak. Built with clean code &amp; Tailwind CSS.</span
+          >
+        </p>
+        <div class="flex items-center gap-4">
+          <a
+            href="#home"
+            data-i18n="footer.backTop"
+            class="hover:text-white transition-colors"
+            >Back to Top &uarr;</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+    <div
+      id="project-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm"
+    >
+      <div
+        class="bg-obsidianCard border border-slate-600 text-white w-full max-w-xl rounded-2xl p-6 sm:p-7 shadow-2xl relative max-h-[90vh] overflow-y-auto"
+      >
+        <button
+          type="button"
+          id="close-modal-btn"
+          aria-label="Close Modal"
+          class="absolute top-4 right-4 p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+
+        <span
+          id="modal-category"
+          class="inline-block px-2.5 py-1 rounded-md bg-slate-800 text-sky-300 text-[10px] font-semibold uppercase tracking-wider"
+          >Category</span
+        >
+        <h3
+          id="modal-title"
+          class="mt-2 font-display font-bold text-xl sm:text-2xl text-white"
+        >
+          Project Title
+        </h3>
+
+        <!-- Structured Problem / Solution / Outcomes Case Study Blocks -->
+        <div class="mt-4 space-y-3 text-xs sm:text-sm">
+          <div
+            class="p-3.5 rounded-xl bg-slate-900/75 border border-obsidianBorder"
+          >
+            <div
+              data-i18n="modal.problemHeading"
+              class="text-[11px] font-bold uppercase tracking-wider text-amber-300 mb-1"
+            >
+              Problem
+            </div>
+            <p id="modal-problem" class="text-slate-300 leading-relaxed"></p>
+          </div>
+
+          <div
+            class="p-3.5 rounded-xl bg-slate-900/75 border border-obsidianBorder"
+          >
+            <div
+              data-i18n="modal.solutionHeading"
+              class="text-[11px] font-bold uppercase tracking-wider text-sky-300 mb-1"
+            >
+              Solution
+            </div>
+            <p id="modal-solution" class="text-slate-300 leading-relaxed"></p>
+          </div>
+
+          <div
+            class="p-3.5 rounded-xl bg-slate-900/75 border border-obsidianBorder"
+          >
+            <div
+              data-i18n="modal.outcomesHeading"
+              class="text-[11px] font-bold uppercase tracking-wider text-emerald-300 mb-1.5"
+            >
+              Key Outcomes
+            </div>
+            <ul
+              id="modal-outcomes"
+              class="space-y-1.5 text-slate-300 list-disc list-inside"
+            ></ul>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <div
+            data-i18n="modal.techHeading"
+            class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2"
+          >
+            Tech Stack
+          </div>
+          <div id="modal-tags" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <div
+          class="mt-6 pt-4 border-t border-obsidianBorder flex items-center justify-end gap-3"
+        >
+          <button
+            type="button"
+            id="modal-close-footer"
+            data-i18n="modal.closeBtn"
+            class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white transition-colors"
+          >
+            Close
+          </button>
+          <a
+            href="https://github.com/phornsopheak2025"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="modal.githubBtn"
+            class="px-4 py-2 rounded-lg bg-white text-obsidian hover:bg-slate-200 text-xs font-semibold transition-colors"
+          >
+            View GitHub Profile
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/javascript.js"></script>
+    <script src="js/nav.js"></script>
+  </body>
+</html>

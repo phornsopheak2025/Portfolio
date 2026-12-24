@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Flower. – fresh, natural and beautiful flowers, bouquets and gifts delivered to your door.">
+    <title>Flower. | Fresh Flowers &amp; Bouquets</title>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <!-- header section start -->
+    <header>
+        <button class="menu-btn fas fa-bars" id="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar"></button>
+
+        <a href="#home" class="logo">Flower<span>.</span></a>
+
+        <nav class="navbar" id="navbar" aria-label="Main">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#product">Product</a>
+            <a href="#review">Review</a>
+        </nav>
+
+        <div class="icons">
+            <button class="fas fa-heart" id="wish-btn" aria-label="Open wishlist"><span class="badge" id="wish-count">0</span></button>
+            <button class="fas fa-shopping-cart" id="cart-btn" aria-label="Open cart"><span class="badge" id="cart-count">0</span></button>
+            <button class="fas fa-user" id="user-btn" aria-label="Account"></button>
+        </div>
+    </header>
+    <!-- header section end -->
+
+
+    <main>
+    <!-- home section start -->
+    <section class="home" id="home">
+        <div class="content">
+            <h3>fresh flowers</h3>
+            <span>natural &amp; beautiful flower</span>
+            <p>Hand-picked blooms, arranged by local florists and delivered fresh to your door.
+            Brighten up your home or surprise someone you love – every bouquet is made to order.</p>
+            <a href="#product" class="btn">shop now</a>
+        </div>
+    </section>
+    <!-- home section end -->
+
+
+    <!-- about section start -->
+    <section class="about" id="about">
+
+        <h1 class="heading"><span>about</span> us</h1>
+
+        <div class="row">
+            <div class="video-container">
+                <video id="about-video" src="video_about.mp4" loop autoplay muted playsinline preload="metadata" aria-label="Our flower shop"></video>
+                <h3>best flower sellers</h3>
+                <button class="video-toggle fas fa-pause" id="video-toggle" aria-label="Pause video"></button>
+            </div>
+
+            <div class="content">
+                <h3>why choose us?</h3>
+                <p>We source our flowers directly from growers and arrange them the same day they are
+                delivered, so every petal arrives fresh and full of colour.</p>
+                <p>From birthdays and weddings to a simple "thank you", our florists craft bouquets that
+                say exactly what you mean – and if you are not happy, we will make it right.</p>
+                <a href="#product" class="btn">learn more</a>
+            </div>
+        </div>
+
+    </section>
+    <!-- about section end -->
+
+
+    <!-- icons section start -->
+    <section class="icons-container" aria-label="Our promises">
+        <div class="icon-box">
+            <i class="fas fa-truck"></i>
+            <div class="info">
+                <h3>free delivery</h3>
+                <span>on orders over $50</span>
+            </div>
+        </div>
+        <div class="icon-box">
+            <i class="fas fa-seedling"></i>
+            <div class="info">
+                <h3>always fresh</h3>
+                <span>picked this morning</span>
+            </div>
+        </div>
+        <div class="icon-box">
+            <i class="fas fa-rotate-left"></i>
+            <div class="info">
+                <h3>easy returns</h3>
+                <span>7-day guarantee</span>
+            </div>
+        </div>
+        <div class="icon-box">
+            <i class="fas fa-headset"></i>
+            <div class="info">
+                <h3>24/7 support</h3>
+                <span>we are here to help</span>
+            </div>
+        </div>
+    </section>
+    <!-- icons section end -->
+
+
+    <!-- product section start -->
+    <section class="product" id="product">
+
+        <h1 class="heading">our <span>products</span></h1>
+
+        <div class="product-tools">
+            <div class="filters" id="filters" role="group" aria-label="Filter products">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="roses">Roses</button>
+                <button class="filter" data-filter="tulips">Tulips</button>
+                <button class="filter" data-filter="lilies">Lilies</button>
+                <button class="filter" data-filter="mixed">Mixed</button>
+            </div>
+            <label class="search">
+                <i class="fas fa-search"></i>
+                <input type="search" id="search" placeholder="search flowers" aria-label="Search flowers">
+            </label>
+        </div>
+
+        <div class="box-container" id="product-grid"></div>
+        <p class="empty-note" id="no-results" hidden>No flowers match your search. Try another word or filter.</p>
+
+    </section>
+    <!-- product section end -->
+
+
+    <!-- gift banner start -->
+    <section class="banner">
+        <div class="content">
+            <h3>gift sets</h3>
+            <span>Flowers + a handwritten card</span>
+            <p>Add a personal message to any bouquet at checkout. We will write it by hand.</p>
+            <a href="#product" class="btn">order now</a>
+        </div>
+    </section>
+    <!-- gift banner end -->
+
+
+    <!-- review section start -->
+    <section class="review" id="review">
+
+        <h1 class="heading">customer's <span>review</span></h1>
+
+        <div class="review-summary" id="review-summary" aria-live="polite"></div>
+
+        <div class="box-container" id="review-grid"></div>
+
+        <form class="review-form" id="review-form" novalidate>
+            <h3>write a review</h3>
+            <div class="row-fields">
+                <div class="field">
+                    <input type="text" id="rv-name" placeholder="your name" maxlength="40" required aria-label="Your name">
+                    <small class="error" data-for="rv-name"></small>
+                </div>
+                <fieldset class="rating-input" aria-label="Rating">
+                    <legend class="sr-only">Rating</legend>
+                    <input type="radio" name="rating" id="r5" value="5"><label for="r5" title="5 stars" class="fas fa-star"></label>
+                    <input type="radio" name="rating" id="r4" value="4"><label for="r4" title="4 stars" class="fas fa-star"></label>
+                    <input type="radio" name="rating" id="r3" value="3"><label for="r3" title="3 stars" class="fas fa-star"></label>
+                    <input type="radio" name="rating" id="r2" value="2"><label for="r2" title="2 stars" class="fas fa-star"></label>
+                    <input type="radio" name="rating" id="r1" value="1"><label for="r1" title="1 star" class="fas fa-star"></label>
+                </fieldset>
+            </div>
+            <small class="error" data-for="rating"></small>
+            <div class="field">
+                <textarea id="rv-text" rows="4" placeholder="tell us about your flowers" maxlength="400" required aria-label="Your review"></textarea>
+                <small class="error" data-for="rv-text"></small>
+            </div>
+            <button type="submit" class="btn">submit review</button>
+        </form>
+
+    </section>
+    <!-- review section end -->
+
+
+    </main>
+
+
+    <!-- footer start -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <a href="#home" class="logo">Flower<span>.</span></a>
+                <p>Fresh, natural and beautiful flowers for every moment.</p>
+                <div class="share">
+                    <a href="#" class="fab fa-facebook-f" aria-label="Facebook"></a>
+                    <a href="#" class="fab fa-instagram" aria-label="Instagram"></a>
+                    <a href="#" class="fab fa-line" aria-label="Line"></a>
+                </div>
+            </div>
+            <div>
+                <h3>quick links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#product">Product</a>
+                <a href="#review">Review</a>
+            </div>
+            <div>
+                <h3>newsletter</h3>
+                <p>Get seasonal offers straight to your inbox.</p>
+                <form id="news-form" novalidate>
+                    <input type="email" id="news-email" placeholder="your email" aria-label="Email for newsletter">
+                    <button type="submit" class="fas fa-paper-plane" aria-label="Subscribe"></button>
+                </form>
+                <small class="error" data-for="news-email"></small>
+                <p class="form-status" id="news-status" role="status"></p>
+            </div>
+        </div>
+        <p class="credit">&copy; <span id="year"></span> Flower. All rights reserved.</p>
+    </footer>
+    <!-- footer end -->
+
+
+    <a href="#home" class="to-top fas fa-arrow-up" id="to-top" aria-label="Back to top"></a>
+
+    <!-- side panel (cart / wishlist) -->
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="panel" id="panel" aria-hidden="true" aria-label="Cart and wishlist">
+        <div class="panel-head">
+            <div class="tabs" role="tablist">
+                <button role="tab" id="tab-cart" data-tab="cart" class="active">Cart</button>
+                <button role="tab" id="tab-wish" data-tab="wish">Wishlist</button>
+            </div>
+            <button class="fas fa-xmark close" id="panel-close" aria-label="Close panel"></button>
+        </div>
+        <div class="panel-body" id="panel-body"></div>
+        <div class="panel-foot" id="panel-foot"></div>
+    </aside>
+
+    <!-- modal (login / checkout / order done) -->
+    <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <button class="fas fa-xmark close" id="modal-close" aria-label="Close"></button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
